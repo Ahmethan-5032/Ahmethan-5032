@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Ahmethan Kucak
 
-<!--
-**Ahmethan-5032/Ahmethan-5032** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Full-Stack Development student focused on building modern, scalable and user-friendly web applications.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Currently learning and building with React, Node.js, Express and MongoDB
+- Interested in full-stack web development, UI/UX design and scalable application architecture
+- Working on location-based social web applications and modern frontend experiences
+- Focused on improving both frontend and backend development skills
+
+## Tech Stack
+
+- Frontend: React, Vite, JavaScript, HTML, CSS
+- Backend: Node.js, Express.js
+- Database: MongoDB
+- Tools: Git, GitHub, VS Code, Vercel, Render
+
+## Current Project
+
+### NOW Here
+
+A full-stack location-based social web application with map feed, posts, profiles, badges, camera features and social interaction.
+
+Repository: [NOW Here](https://github.com/Ahmethan-5032/now-here)
+
+## Goals
+
+- Build production-ready full-stack applications
+- Improve backend architecture and API design
+- Develop stronger UI/UX and responsive design skills
+- Create portfolio-level projects for real-world use
